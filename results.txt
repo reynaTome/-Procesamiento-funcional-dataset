@@ -1,0 +1,20 @@
+RESULTADOS DEL DATASET K-DRAMA
+
+NUM1 (Year of release)
+meanStat = 2018.256
+minStat  = 2003.0
+maxStat  = 2022.0
+
+NUM2 (Number of episodes)
+meanStat = 19.064
+minStat  = 1.0
+maxStat  = 133.0
+
+Parametros de transformacion:
+L = 20
+PAD_CHAR = '*'
+
+Ejemplos de transformacion:
+MOVE TO HEAVEN******
+FLOWER OF EVIL******
+HOSPITAL PLAYLIST***
